@@ -1,0 +1,11 @@
+new check
+origin	git@github.com:sibrahi7/presidio.git (fetch)
+origin	git@github.com:sibrahi7/presidio.git (push)
+0
+text: My name is sibrahi7, sibrahi7
+items:
+[
+    {'start': 21, 'end': 29, 'entity_type': 'PERSON', 'text': 'sibrahi7', 'operator': 'replace'},
+    {'start': 11, 'end': 19, 'entity_type': 'PERSON', 'text': 'sibrahi7', 'operator': 'replace'}
+]
+
